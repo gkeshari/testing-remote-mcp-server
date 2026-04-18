@@ -20,6 +20,12 @@ def add(a: int, b: int) -> int:
     """Add two numbers."""
     return a + b
 
+@mcp.tool
+def calculate_area(radius: float) -> float:
+    """Calculate the area of a circle given its radius."""
+    import math
+    return math.pi * radius ** 2
+
 # Resource : Server Information
 @mcp.resource("info://server")
 def server_info():
